@@ -1,0 +1,202 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: YoungSerif;
+  src: url(assets/fonts/young-serif/YoungSerif-Regular.ttf);
+}
+
+@font-face {
+  font-family: Outline;
+  src: url(assets/fonts/outfit/Outfit-VariableFont_wght.ttf);
+  font-weight: 300;
+}
+
+body {
+  background-color: hsl(30, 54%, 90%);
+  font-weight: lighter;
+  line-height: 1.5;
+
+  font-family: "Figtree", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+}
+.flex-container {
+  display: flex;
+  justify-content: center;
+  /* min-width: 100%; */
+  align-items: center;
+}
+.main-container {
+  background-color: hsl(0, 0%, 100%);
+  padding: 2rem;
+  margin-top: 5rem;
+  margin-bottom: 5rem;
+  border-radius: 1.5rem;
+  max-width: 740px;
+  width: 100%;
+}
+img {
+  width: 100%;
+  border-radius: 0.7rem;
+  margin-top: 0.5rem;
+  margin-bottom: 1.5rem;
+  /* height: auto;
+   display: block; removes whitespace below image 
+   object-fit: cover; optional: scales image to cover container */
+}
+h1 {
+  font-family: Youngserif;
+  font-weight: lighter;
+  font-size: 1200;
+  color: hsl(24, 5%, 18%);
+  margin-bottom: 1rem;
+}
+.intro-text {
+  color: hsl(30, 10%, 34%);
+  font-size: 18px;
+  margin-bottom: 1.5rem;
+}
+.preparation-time-container {
+  background-color: hsl(330, 100%, 98%);
+  padding: 1.3rem;
+  border-radius: 1rem;
+}
+.preparation-time-details {
+  color: hsl(332, 51%, 32%);
+  font-size: 1.3rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+}
+.prep-time-list {
+  list-style: inside;
+}
+ul {
+  list-style: inside;
+  font-size: 18px;
+  color: hsl(30, 10%, 34%);
+  font-family: Outline;
+}
+ul li {
+  font-family: Outline;
+  margin-top: 1rem;
+  color: hsl(30, 10%, 34%);
+  font-size: 18px;
+}
+ul li::marker {
+  color: hsl(332, 51%, 32%);
+}
+ul li strong,
+ol li strong {
+  font-weight: bold;
+  color: hsl(24, 5%, 18%);
+}
+.preparation-ingredients,
+.preparation-instructions,
+.nutritional-value {
+  color: hsl(14, 45%, 36%);
+  font-size: 2rem;
+  font-weight: 500;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-family: Youngserif;
+}
+ol {
+  margin-top: 1rem;
+  color: hsl(30, 10%, 34%);
+  font-size: 18px;
+  list-style-position: inside;
+  color: hsl(30, 10%, 34%);
+  font-family: Outline;
+}
+ol li::marker {
+  color: hsl(332, 51%, 32%);
+}
+.list-container,
+p {
+  margin-top: 1rem;
+  font-family: Outline;
+  font-size: 1.3rem;
+  color: hsl(30, 10%, 34%);
+}
+p {
+  margin-top: 0;
+}
+.list-head {
+  font-weight: bold;
+  color: hsl(24, 5%, 18%);
+}
+.table-list {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+}
+.mass {
+  color: hsl(14, 45%, 36%);
+}
+hr {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  color: hsl(0, 0%, 91%);
+}
+.list-container hr {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.mass {
+  color: hsl(14, 45%, 36%);
+  flex-basis: 30%; /*  You can adjust this percentage to control the width of the nutrient values */
+}
+
+.nutrient {
+  flex-grow: 1; /* Ensures that the nutrient name stretches and aligns with the value */
+}
+@media (max-width: 720px) {
+  body {
+    padding: 0;
+  }
+
+  .flex-container {
+    padding: 0;
+  }
+
+  .main-container {
+    width: 100%;
+    margin: 0;
+    padding: 1.5rem;
+    border-radius: 0;
+  }
+
+  img {
+    border-radius: 0;
+    margin: -1.5rem -1.5rem 1.5rem -1.5rem;
+    width: calc(100% + 3rem);
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .intro-text,
+  ul li,
+  ol,
+  p {
+    font-size: 1rem;
+  }
+
+  .preparation-ingredients,
+  .preparation-instructions,
+  .nutritional-value {
+    font-size: 1.5rem;
+  }
+
+  .table-list {
+    width: 100%;
+  }
+}
